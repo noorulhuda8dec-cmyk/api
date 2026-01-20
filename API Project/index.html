@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animals App JSON</title>
+    <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 30px;
+            background: linear-gradient(to right, #be75ac,#dad3d3);
+        }
+        input{
+            padding: 10px;
+            border-radius: 5px;
+        }
+        button{
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Animals App (JSON Web API)</h2>
+    <input type="text" id="animal" placeholder="Enter Animal Name">
+    <button onclick="getAnimal()">Get Animal Info</button>
+
+    <p id="result"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
